@@ -1,0 +1,29 @@
+{
+  "primaryColor": "#4D91FF",
+  "hook": {
+    "requests": ["A table for four at seven?", "Any space left tonight?", "Can we move it to eight?"],
+    "line": "And the phone keeps ringing."
+  },
+  "brand": {"claim": "Everything your restaurant needs online"},
+  "tables": {
+    "title": "Booked online. Already on your floor plan.",
+    "text": "Guests book in a few clicks. You see right away which table is free.",
+    "toast": "New reservation, 20:00"
+  },
+  "rewards": {
+    "title": "Every visit pays off.",
+    "text": "With Reservly Rewards, guests collect points or stamps in one app.",
+    "cardTitle": "Your stamp card",
+    "done": "Redeem reward"
+  },
+  "menu": {
+    "title": "One menu, many languages.",
+    "text": "Guests open it with a QR code. No app, no sign-up.",
+    "languages": [
+      {"code": "EN", "heading": "Menu", "dishes": ["Tomato soup", "Fried salmon", "Mushroom risotto", "Apple strudel"]},
+      {"code": "DE", "heading": "Speisekarte", "dishes": ["Tomatensuppe", "Gebratener Lachs", "Pilzrisotto", "Apfelstrudel"]},
+      {"code": "IT", "heading": "Menù", "dishes": ["Zuppa di pomodoro", "Salmone arrosto", "Risotto ai funghi", "Strudel di mele"]}
+    ]
+  },
+  "outro": {"title": "More time for your guests.", "button": "Try it for free", "url": "reservly.at"}
+}
